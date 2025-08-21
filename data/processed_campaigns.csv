@@ -1,0 +1,6 @@
+subject,content,send_time,open_rate,click_rate,hour_sent,day_of_week,is_weekend,subject_length,content_length,open_rate_scaled,click_rate_scaled
+Big Discount Just Today!," ""Don't miss our 50% off deal...""",2024-07-01 10:00:00,0.45,0.22,10,0,0,24,33,0.930917280422999,0.8897179457919516
+Weekly Tips," ""Here are this week's top productivity tips...""",2024-07-01 08:00:00,0.22,0.06,8,0,0,11,48,-1.5021619752280206,-1.4063283659292138
+Join our Webinar," ""Learn the secrets of digital marketing...""",2024-07-01 18:00:00,0.35,0.15,18,0,0,16,44,-0.12694326551222723,-0.11480231558605837
+Exclusive for You," ""We prepared a surprise just for you...""",2024-07-02 12:00:00,0.48,0.25,12,1,0,17,41,1.2482754442035664,1.32022662923967
+Product Update," ""Check out the new features in your dashboard...""",2024-07-02 09:00:00,0.31,0.11,9,1,0,14,50,-0.5500874838863173,-0.6888138935163497
